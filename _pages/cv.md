@@ -20,6 +20,10 @@ Education
 
 Work experience
 ======
+* Nov. 2026 – Dec. 2026: Visiting Researcher
+  * Preclinical MRI Group, Oxford Centre for Integrative Neuroimaging (OxCIN), University of Oxford, UK
+  * Working on an open-source interpreter for running Pulseq sequences on Bruker scanners (sequence programming)
+
 * Oct. 2025 – present: Researcher & Research Facility Manager
   * Instituto de Neurociencias CSIC-UMH, Alicante, Spain
   * Manages preclinical MRI operations and provides scientific consulting to facility users
