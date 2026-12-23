@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+<img src="{{ '/images/mri-banner.svg' | relative_url }}" alt="Animated illustration of clinical (human) and preclinical (mouse) MRI brain slices with diffusion tractography fibres" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 1.5em;">
+
 I am a neuroscientist and biophysicist. I work as a **Researcher and Preclinical MRI Research Facility Manager** at the [Instituto de Neurociencias CSIC-UMH](https://in.umh-csic.es/) in Alicante, Spain. I am also a Research Associate at the Sir Peter Mansfield Imaging Centre (University of Nottingham, UK) and at the Schulich School of Medicine & Dentistry (University of Western Ontario, Canada).
 
 My research combines machine learning, multimodal neuroimaging, microscopy, immunohistochemistry and gut microbiota data to study neurological and psychiatric disorders, including alcohol use disorder, aging and Alzheimer's disease. I work across clinical and preclinical models, using diffusion MRI, tractography and brain connectomics to understand how the brain changes in health and disease.

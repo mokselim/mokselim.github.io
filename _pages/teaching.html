@@ -7,6 +7,25 @@ author_profile: true
 
 {% include base_path %}
 
+<h2>Teaching in action</h2>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1em; margin-bottom: 2em;">
+  <figure style="margin: 0;">
+    <a href="{{ base_path }}/images/teaching/mri-image-analysis-class.jpg"><img src="{{ base_path }}/images/teaching/mri-image-analysis-class.jpg" alt="Lecturing to students at computer workstations showing brain MRI images" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;"></a>
+    <figcaption>Hands-on MRI image analysis session.</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <a href="{{ base_path }}/images/teaching/neurotecheu-lab-visit.jpg"><img src="{{ base_path }}/images/teaching/neurotecheu-lab-visit.jpg" alt="Explaining a research poster to a group of students in the lab" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;"></a>
+    <figcaption>Lab visit with NeurotechEU Summer School students.</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <a href="{{ base_path }}/images/teaching/neurotecheu-summer-school.jpg"><img src="{{ base_path }}/images/teaching/neurotecheu-summer-school.jpg" alt="Helping students on laptops during a practical session" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;"></a>
+    <figcaption>Practical session, NeurotechEU Summer School on Preclinical MRI and Spectroscopy.</figcaption>
+  </figure>
+</div>
+
+<h2>Courses</h2>
+
 {% for post in site.teaching reversed %}
   {% include archive-single.html %}
 {% endfor %}
